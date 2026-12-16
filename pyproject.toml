@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pp33-2026-crossborder-data-mapper"
+version = "0.1.0"
+description = "Scanner & dashboard mapping third-party LLM/API endpoints for cross-border data transfers under Indonesia PP 33/2026."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+dependencies = []
+
+[project.scripts]
+pp33-mapper = "pp33_mapper.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pp33_mapper*"]

@@ -1,0 +1,36 @@
+{
+  "organization": "PT Contoh AI Nusantara",
+  "system_name": "Customer Support & Document AI",
+  "dpo": {
+    "appointed": true,
+    "name": "Rina Kusuma",
+    "email": "dpo@contoh-ai.co.id"
+  },
+  "lawful_basis_documented": true,
+  "explicit_consent_for_cross_border": false,
+  "dpia_completed": false,
+  "breach_notification_runbook_72h": true,
+  "data_subject_deletion_supported": false,
+  "processors": {
+    "openai": {
+      "name": "OpenAI API",
+      "jurisdiction": "US",
+      "is_cross_border": true,
+      "purpose": "Ticket summarization",
+      "transfer_basis": "scc",
+      "dpa_signed": true,
+      "no_training_verified": true,
+      "breach_sla_hours": 72
+    },
+    "anthropic": {
+      "name": "Anthropic Claude API",
+      "jurisdiction": "US",
+      "is_cross_border": true,
+      "purpose": "Document classification",
+      "transfer_basis": "undocumented",
+      "dpa_signed": false,
+      "no_training_verified": false,
+      "breach_sla_hours": 72
+    }
+  }
+}
