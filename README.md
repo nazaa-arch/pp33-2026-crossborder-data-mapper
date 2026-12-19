@@ -1,5 +1,7 @@
 # PP 33/2026 Cross-Border Data & Processor Mapper
 
+[![CI](https://github.com/nazaa-arch/pp33-2026-crossborder-data-mapper/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/pp33-2026-crossborder-data-mapper/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Scanner & dashboard mapping third-party LLM/API endpoints for cross-border personal data transfers under Indonesia's **PP 33/2026** (UU PDP implementing regulation) ahead of the **16 January 2027** enforcement deadline.
 
 ## Purpose
