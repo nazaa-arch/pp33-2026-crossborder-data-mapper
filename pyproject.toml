@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pp33-2026-crossborder-data-mapper"
-version = "0.1.0"
+version = "1.0.0"
 description = "Scanner & dashboard mapping third-party LLM/API endpoints for cross-border data transfers under Indonesia PP 33/2026."
 readme = "README.md"
 requires-python = ">=3.10"
